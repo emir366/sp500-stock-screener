@@ -118,12 +118,12 @@ python main.py --list-sectors
 
 | Argument | Description | Default |
 | :--- | :--- | :--- |
-| `--threshold N` | Minimum composite score to display | `60` |
+| `--threshold N` | Minimum composite score to display | `70` |
 | `--view MODE` | View mode: `overall`, `metric`, `sector`, `detail` | `overall` |
 | `--metric NAME` | Metric to rank by (required for `metric` view) | `None` |
 | `--sector NAME` | Sector to filter by (required for `sector` view) | `None` |
 | `--symbol TICKER` | Ticker symbol to inspect (required for `detail` view) | `None` |
-| `--top N` | Limit table output to top N results | `25` |
+| `--top N` | Limit table output to top N results | `50` |
 | `--all`   | Output all matching results | — |
 | `--refresh` | Force re-fetch data, ignoring local cache | `False` |
 | `--export PATH` | Export screened results to specified CSV path | `None` |
