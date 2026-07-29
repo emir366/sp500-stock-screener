@@ -124,6 +124,7 @@ python main.py --list-sectors
 | `--sector NAME` | Sector to filter by (required for `sector` view) | `None` |
 | `--symbol TICKER` | Ticker symbol to inspect (required for `detail` view) | `None` |
 | `--top N` | Limit table output to top N results | `25` |
+| `--all`   | Output all matching results
 | `--refresh` | Force re-fetch data, ignoring local cache | `False` |
 | `--export PATH` | Export screened results to specified CSV path | `None` |
 | `--list-metrics` | Print all available metric short-names and exit | — |
