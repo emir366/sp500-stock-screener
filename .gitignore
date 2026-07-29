@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.csv
+data/
+test_bugs.py
+.DS_Store
+env/
+*.csv
