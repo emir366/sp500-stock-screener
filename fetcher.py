@@ -126,12 +126,16 @@ def fetch_fundamentals(tickers_info: list[dict], force_refresh: bool = False) ->
                     for key in keys_to_fetch:
                         data_dict[key] = info.get(key, None)
                         
-                    if not data_dict.get("sector"):
+                    if not data_dict["sector"]:
                         data_dict["sector"] = ticker_dict.get("sector")
-                        
+                    
+                    # Convert Debt to Equity percentage to ratio
+                    if data_dict["debtToEquity"] is not None:
+                        data_dict["debtToEquity"] /= 100
+                    
                     # Compute FCF Yield
-                    fcf = data_dict.get("freeCashflow")
-                    mcap = data_dict.get("marketCap")
+                    fcf = data_dict["freeCashflow"]
+                    mcap = data_dict["marketCap"]
                     
                     if fcf is not None and mcap is not None and mcap > 0:
                         data_dict["fcf_yield"] = fcf / mcap
